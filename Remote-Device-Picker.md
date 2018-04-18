@@ -1,0 +1,1 @@
+Remote Device Picker is a Dialog Control that will be useful for Project Rome.
